@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/pedro/Downloads/calhas-oliveira-site-v2/calhas-oliveira-site-v2/app/globals.css"],"sourcesContent":["\n:root { --gold:#f2b536; --gold-2:#d89216; --navy:#071426; --dark:#07111f; --muted:#64748b; }\n* { box-sizing: border-box; }\nhtml { scroll-behavior: smooth; }\nbody { margin:0; background:#f8fafc; color:#0f172a; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; }\n::selection { background: rgba(242,181,54,.32); }\n.focus-ring:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }\n.hero-grid { background-image: radial-gradient(circle at top left, rgba(242,181,54,.25), transparent 34%), linear-gradient(135deg, rgba(7,20,38,.94), rgba(5,10,20,.98)); }\n.glass { background: rgba(255,255,255,.09); backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,.14); }\n.text-balance { text-wrap: balance; }\n.card-shadow { box-shadow: 0 24px 80px rgba(15,23,42,.12); }\n"],"names":[],"mappings":"AACA;;;;;;;;AACA;;;;AACA;;;;AACA;;;;;;;AACA;;;;AACA;;;;;AACA;;;;AACA;;;;;;;AACA;;;;AACA"}}]
+}
